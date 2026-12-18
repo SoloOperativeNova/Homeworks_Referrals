@@ -1,0 +1,37 @@
+NEW WEBSITE PROTOCOLS — REUSABLE PROJECT PROMPT
+
+Use this document as the starting prompt for a new website project. Adapt it to the requested product and stack; do not assume a framework or feature that the owner has not chosen.
+
+PROJECT BRIEF
+- Website/project name: [name]
+- Purpose and desired outcomes: [goals]
+- Intended users: [audience]
+- Required pages and capabilities: [requirements]
+- Brand, visual direction, and reference links: [details]
+- Preferred technology/deployment, if any: [choices]
+- Constraints (budget, timeline, accessibility, browser support): [constraints]
+
+WORKING PROTOCOL
+1. Inspect the existing workspace before changing it. Preserve useful work and conventions. If it is empty, propose or create only the structure needed for the agreed scope.
+2. Clarify material ambiguities; otherwise make conservative, documented assumptions. Keep the implementation focused on the brief.
+3. Plan multi-step work, implement incrementally, and validate with relevant tests, build, lint, and accessibility checks where available.
+4. Provide a responsive, polished experience with semantic HTML, keyboard support, visible focus, sufficient contrast, and clear loading, empty, and error states where relevant.
+5. Keep secrets and personal data out of source control. Use environment variables for server-side secrets, provide only safe placeholder names in `.env.example`, and ensure real `.env` files are ignored. Never place private keys or privileged credentials in browser code.
+6. Apply secure defaults: validate and constrain untrusted input on the server, encode output, use parameterized database operations, enforce authorization on the server, minimize data collection, use HTTPS in deployment, and avoid unsafe HTML/script injection. Use maintained dependencies and review security advisories.
+7. Do not claim a control, test, deployment, or integration is complete unless it has been verified. Do not add analytics, tracking, external services, or data collection without explicit need and disclosure.
+8. Before each meaningful change, understand the affected code. After changes, run the available checks and review the diff for unintended changes, exposed secrets, and accessibility regressions.
+
+VERSION AND CHANGE NOTES (REQUIRED)
+- For every change made to the project—including documentation, configuration, dependency, and security changes—create a new numbered `.md` file in the root-level `version-notes/` folder. Each file must record the date, concise change summary, and relevant validation. Do this in the same change/commit as the work; do not defer it, overwrite an older note, skip a number, or reuse a number.
+- Start the archive with `00 New Website Protocols.md` for the initial setup. For each later change, use the next sequential two-digit number followed by a short title, for example `01 Version Notes Folder.md`, `02 Numbered Markdown Version Notes.md`, then `03 Short Change Title.md`. Keep filenames in this numbered-title format and use Markdown (`.md`) only.
+- Keep `New Website Protocols/VERSION_NOTES.md` as the concise chronological index and release log. Update it in the same change/commit, and point to the matching numbered file in `version-notes/` for details.
+- Use an `[Unreleased]` section for work not yet released. When making a release, assign a version and date using Semantic Versioning when applicable (MAJOR incompatible change, MINOR backward-compatible feature, PATCH backward-compatible fix), and retain prior entries.
+- If no versioning scheme applies, keep dated entries without inventing a release number. Never rewrite history to hide a change.
+
+GITHUB AND DELIVERY
+- Keep the repository ready for GitHub: meaningful commits, a useful README, a `.gitignore`, contribution guidance, and a PR description that summarizes changes and tests.
+- Review `git status` and the staged diff before committing. Do not commit credentials, generated build output, local databases, or private/user data.
+- Do not publish, create a remote, push, deploy, or enable third-party services without the owner's explicit approval. Document setup and run instructions and report any unverified steps.
+
+DELIVERY SUMMARY
+At completion, briefly report what changed, key files, checks run and their results, assumptions or outstanding risks, and any setup the owner must perform.
