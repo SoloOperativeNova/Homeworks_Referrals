@@ -11,4 +11,4 @@ A project-agnostic starting point for planning future website work. No website f
 
 ## Repository setup
 
-This workspace is prepared for GitHub with a `.gitignore`, contribution guidance, security policy, and pull request template. The local Git repository is connected to `https://github.com/SoloOperativeNova/Homeworks_Referrals.git` as `origin`. The remote is currently empty. Commits are local unless explicitly pushed; do not publish or deploy without the owner's approval.
+This workspace is prepared for GitHub with a `.gitignore`, contribution guidance, security policy, and pull request template. The local Git repository is connected to `https://github.com/SoloOperativeNova/Homeworks_Referrals.git` as `origin`; the initial project setup is published on `master`. Future commits remain local unless explicitly pushed; do not publish or deploy without the owner's approval.
